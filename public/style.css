@@ -1,7 +1,18 @@
-img {
+figure {
+	all: unset;
 	position: fixed;
 	/* width: 65vw; */
-	width: 132vw;
+
+	img {
+		width: 132vw;
+	}
+
+	font-family: "Courier New", Courier, monospace;
+
+	figcaption {
+		position: fixed;
+		bottom: 0;
+	}
 }
 
 .grid {
@@ -9,7 +20,6 @@ img {
 	display: grid;
 	grid-template-columns: repeat(200, 1fr);
 	grid-template-rows: repeat(200, 1fr);
-	list-style: none;
 	aspect-ratio: 1 / 1;
 }
 
@@ -28,7 +38,7 @@ li {
 		inset: 0;
 		position: absolute;
 		scale: 2;
-		border: 1px solid red;
+		border: 1px solid rgb(55, 255, 20);
 	}
 }
 .a {
